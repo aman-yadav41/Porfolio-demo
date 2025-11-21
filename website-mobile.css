@@ -1,0 +1,153 @@
+		/* Mobile CSS */
+    
+/* navigation bar */
+    
+#navbar{
+   flex-direction: column;
+    }
+    
+.logo{
+    margin-top: 8px;
+    margin-bottom: 0px;
+      
+    }
+  
+.logo img{
+      height: 40px;
+       width: 40px;
+    }
+
+#navbar ul li a {
+     padding: 2px 10px;
+     font-size: 0.5rem;
+    }
+ 
+    
+/* Home Section */
+
+
+#home{
+ flex-direction: column;
+ height: 750px;
+}
+
+#home::before{
+  height: 750px;
+}
+
+.intro, .welcome{
+    margin-left: 5px;
+    margin-top: 5px ;
+    font-size: 0.8rem;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    }
+
+.image img{
+		  height: auto;
+		  width: 220px;
+		  border-top-right-radius: 0px;
+		  border-bottom-right-radius: 0px;
+		}
+.about-intro{
+  font-size: 0.8rem;
+}
+		
+		
+/* About Section */
+
+
+#about .gellery img{
+    width: 180px;
+    margin: 4px;
+  
+}
+
+#about #content{
+  flex-direction: column;
+}
+#about .content{
+  font-size: 1rem;
+}
+
+
+/* Qualification Section */
+
+
+#qualification #content{
+  flex-direction: column;
+}
+#qualification .content{
+  width: 92%;
+  font-size: 1rem;
+}
+#qualification .certificate-link{
+  font-size: 0.5rem;
+}
+
+/*  Skills Section  */
+
+
+#skills #content{
+  flex-direction: column;
+}
+#skills .content{
+  width: 92%;
+  font-size: 1rem;
+}
+
+/*  Project Section  */
+
+
+#project #content{
+  flex-direction: column;
+}
+#project .content{
+  width: 92%;
+  font-size: 1rem;
+}
+
+/*  Contact Section  */
+
+
+#contact #content{
+  flex-direction: column;
+}
+#contact .content{
+  width: 93%;
+  font-size: 1rem;
+}
+
+
+/*  Footer Section */
+
+footer{
+	padding: 10px;
+	font-size: 0.6em;
+}
+
+#form{
+  width: 92%;
+}
+
+/*  Button Section */
+
+.contact-btn1{
+			display: absolute;
+			right: 1%;
+			bottom: 13.8%;
+		}
+
+.contact-btn2{
+			display: absolute;
+			right: 1%;
+			bottom: 5.8%;
+		}
+
+/* footer section*/
+
+footer{
+  font-size: 0.6rem;
+}
+ 	
+ 
