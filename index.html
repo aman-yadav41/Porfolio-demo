@@ -1,0 +1,938 @@
+<!DOCTYPE <!DOCTYPE html>
+
+<html>
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aman Yadav || Personal Portfolio</title>
+  <!--<link rel="stylesheet" href="website-decktop.css">
+  <link rel="stylesheet" media="screen and (max-width: 975px)" href="website-mobile.css">-->
+
+  <style>
+
+       /*  Website CSS  */
+  
+  body{
+    margin: 0;
+    font-family: serif;
+  }
+    
+    /* navigation bar */
+    
+    #navbar{
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      display: flex;
+      flex-direction: row;
+      justify-content: left;
+      align-items: center;
+      z-index: 2;
+    }
+    #navbar::before{
+      content: "";
+      position: absolute;
+      background: black;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      opacity: 0.8;
+      box-shadow: 0px 1px 10px red;
+      
+    }
+    .logo{
+      margin: 2px 10px ;
+      
+    }
+    .logo img{
+            height: 40px;
+            width: 40px;
+            border: 1px solid black;
+            border-radius: 50%;
+            box-shadow: 1px 1px 10px darkorange;
+    }
+    #navbar ul{
+      display: flex;
+    }
+    #navbar ul li {
+      list-style-type: none;
+      font-size: 1.5rem;
+    }
+    #navbar ul li a {
+      color: white;
+      display: block;
+      text-decoration: none;
+      padding: 5px 10px;
+      border-radius: 10px;
+    }
+    #navbar ul li a:hover{
+      color: black;
+      background: white;
+      transition: all ease 0.8s;
+    }
+    
+/* Home */
+#home{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ height: 630px;
+}
+#home::before{
+  content: "";
+  background: url('https://cdn.pixabay.com/photo/2023/07/04/19/43/man-8106958_1280.png') no-repeat center center/cover;
+  position: absolute;
+  z-index: -1;
+  margin: 0;
+  height: 630px;
+  width: 100%;
+  filter: blur(14px);
+}
+ #inline{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+  .intro, .welcome{
+  border: 1px solid blueviolet;
+  border-radius: 10px;
+  padding: 5px;
+  background: rgba(100, 10, 100, 0.6);
+  color: white;
+	font-family: serif;
+  text-align: left;
+  font-size: 0.8rem;
+  list-style: none;
+}
+.about-intro{
+  height: auto;
+  font-size: 1.2rem;
+  padding: 20px;
+  margin: 10px;
+}
+
+	.image img{
+		  border: 1px solid pink;
+		  border-radius: 15px;
+		  box-shadow: -2px 1px 10px mediumblue;
+		  height: auto;
+		  width: 200px;
+		}
+		
+/* About Section */
+
+#about{
+  height: auto;
+  background: rgba(236, 254, 256, 0.8);
+  padding: 5px;
+}
+
+/*#about::before{
+  content: "";
+  position: absolute;
+  background: black;
+  opacity: 0.1;
+  z-index: -1;
+  width: 100%;
+  height: 1200px;
+  border-radius: 15px ;
+}*/
+#about .gellery{
+  display: inline-block;
+  width: 310px;
+  height: auto;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 5%;
+  overflow: hidden;
+  
+}
+#about .gellery img{
+  width: 100%;
+}
+#about .gellery img:hover{
+  transform: scale(1.2);
+  transition: all ease 2s;
+}
+#about .gellery:hover{
+  box-shadow: 1px 1px 10px blue;
+  cursor: pointer;
+  
+}
+#about #content{
+  display: flex;
+  flex-direction: row;
+}
+#about .content{
+  background: rgba(250, 256, 256, 0.8);
+  border: 1px solid black;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  padding: 10px;
+  margin: 5px;
+  
+}
+
+/* Qualification Section */
+
+#qualification{
+  height: auto;
+  padding: 5px;
+}
+
+#qualification #content{
+  display: flex;
+  flex-direction: row;
+}
+#qualification .content{
+  background: rgba(250, 256, 256, 0.8);
+  width: 50%;
+  border: 1px solid black;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  padding: 10px;
+  margin: 5px;
+}
+#qualification .certificate-link{
+  float: right;
+  font-size: 1rem;
+  color: darkblue;
+  background: rgba(10, 10, 10, 0.3);
+  text-decoration: none;
+  padding: 2px;
+  border: 1px solid brown;
+  border-radius: 12px;
+}
+#qualification .certificate-link:hover{
+  background: black;
+  color: white;
+  transition: all ease 0.5s;
+}
+
+/*  Skills Section  */
+
+#skills{
+  height: auto;
+  background: rgba(236, 254, 256, 0.8);
+  padding: 5px;
+}
+
+#skills #content{
+  display: flex;
+  flex-direction: row;
+}
+#skills .content{
+  background: rgba(250, 256, 256, 0.8);
+  width: 50%;
+  border: 1px solid black;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  padding: 10px;
+  margin: 5px;
+}
+
+/*  Project Section  */
+
+#project{
+  height: auto;
+  padding: 5px;
+}
+
+#project #content{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+#project .content{
+  background: rgba(250, 256, 256, 0.8);
+  width: 50%;
+  border: 1px solid black;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  padding: 10px;
+  margin: 5px;
+}
+
+/*  Skills Section  */
+
+#contact{
+  height: auto;
+  background: rgba(236, 254, 256, 0.8);
+  padding: 5px;
+}
+
+#contact #content{
+  display: flex;
+  flex-direction: row;
+}
+#contact .content{
+  font-size: 1.5rem;
+  width: 33.333%;
+  padding: 10px;
+  margin: 1px;
+}
+#contact .quick-links{
+  text-decoration: none;
+  margin: 4px;
+  color: blue;
+}
+#contact .quick-links:hover{
+          text-decoration: underline;
+          
+}
+
+#contact .quick-contact{
+  padding: 5px;
+  margin: 5px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 3px 3px 5px gray;
+}
+#contact .quick-contact:hover{
+  box-shadow: 2px 3px 6px black;
+  padding: 6px;
+  background: rgba(102, 224, 255, 0.2);
+}
+
+
+/*  Contact Form */
+
+#form{
+  margin: 5px;
+  padding: 10px;
+  width: 95%;
+  height: auto;
+  border: 2px solid black;
+  border-radius: 10px;
+  background: linear-gradient(to left, rgb(107, 9, 124) , rgb(98, 28, 203));
+  color: white;
+}
+.span{
+  font-size: 1.5rem;
+}
+.form{
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  width: 92%;
+  height: auto;
+  background: rgba(256, 256, 256, 0.4);
+  color: white;
+  font-weight: bold;
+}
+input::placeholder, textarea::placeholder {
+  color: yellow;
+  opacity: 0.5;
+}
+
+.btn{
+  color: white;
+  font-weight: bold;
+  width: 94%;
+  padding: 10px;
+  border: 2px solid black;
+  box-shadow: 2px 2px 6px rgb(181, 252, 0);
+  border-radius: 10px;
+  background: linear-gradient(to top, rgb(35, 165, 216), rgb(48, 111, 200));
+  cursor: pointer;
+}
+.btn:hover{
+  transform: scale(0.97);
+  transition: all ease 1s;
+}
+
+/*  Footer Section */
+
+footer{
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background-color: rgb(18, 2, 35);
+	color: white;
+	text-align: left;
+	padding: 5px;
+	font-size: 1rem;
+}
+
+.footer{
+  text-decoration: none;
+  color: white;
+}
+.footer:hover{
+  background: white;
+  color: black;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 1px;
+}
+
+
+/*  Button Section */
+
+.contact-btn1{
+			display: absolute;
+			right: 1%;
+			bottom: 12%;
+		}
+
+.call{
+			text-decoration: none;
+			overflow: hidden;
+			color: rgb(0, 0, 0);
+			border: 1px solid gold;
+			border-radius: 40%;
+			font-weight: bold;
+			padding: 8px;
+			background-color: transparent;
+			display: inline-block;
+			z-index: 1;
+			position: fixed;
+			font-family: serif;	
+			font-size: 0.8rem;
+		}
+.call:hover{
+  background: gold;
+  color: black;
+  padding: 10px;
+  transition: all ease 0.2s;
+}
+
+.contact-btn2{
+			display: absolute;
+			right: 1%;
+			bottom: 5%;
+		}
+
+.insta{
+  position: fixed;
+  background-size: cover;
+  overflow: hidden;
+  background : url('https://images.unsplash.com/photo-1633886897663-44c707d71904?q=80&w=1160&auto=format&fit=crop&ixlib= rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')no-repeat center center/cover;
+  height: 40px;
+  width: 40px;
+  border: 1px solid black;
+  border-radius: 40%;
+  opacity: 0.6;
+  z-index: 2;
+}
+.insta:hover{
+  opacity: 6;
+  transform: scale(1.04);
+  transition: all ease 0.5s;
+}
+
+
+/*  Utility Classes*/		
+
+.justify{
+  text-align: justify;
+  padding: 10px;
+}
+.center{
+  text-align: center;
+  font-size: 1.5rem;
+}
+.left{
+  text-align: left;
+}
+p{
+  text-align: center;
+}
+.rights{
+  font-size: 0.8rem;
+  margin-bottom: 15px;
+  padding-left: 10px;
+}
+
+		/* Mobile CSS */
+
+@media (max-width:975px){
+
+		
+    
+/* navigation bar */
+    
+#navbar{
+   flex-direction: column;
+    }
+    
+.logo{
+    margin-top: 8px;
+    margin-bottom: 0px;
+      
+    }
+  
+.logo img{
+      height: 40px;
+       width: 40px;
+    }
+
+#navbar ul li a {
+     padding: 2px 10px;
+     font-size: 0.5rem;
+    }
+ 
+    
+/* Home Section */
+
+
+#home{
+ flex-direction: column;
+ height: 800px;
+}
+
+#home::before{
+  height: 800px;
+}
+
+.intro, .welcome{
+    margin-left: 5px;
+    margin-top: 5px ;
+    font-size: 0.8rem;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    }
+
+.image img{
+		  height: auto;
+		  width: 220px;
+		  border-top-right-radius: 0px;
+		  border-bottom-right-radius: 0px;
+		}
+.about-intro{
+  font-size: 0.8rem;
+}
+		
+		
+/* About Section */
+
+
+#about .gellery{
+    width: 48%;
+    margin: 1px;
+  
+}
+
+#about #content{
+  flex-direction: column;
+}
+#about .content{
+  width: 93%;
+  font-size: 1rem;
+}
+
+
+/* Qualification Section */
+
+
+#qualification #content{
+  flex-direction: column;
+}
+#qualification .content{
+  width: 92%;
+  font-size: 1rem;
+}
+#qualification .certificate-link{
+  font-size: 0.5rem;
+}
+
+/*  Skills Section  */
+
+
+#skills #content{
+  flex-direction: column;
+}
+#skills .content{
+  width: 92%;
+  font-size: 1rem;
+}
+
+/*  Project Section  */
+
+
+#project #content{
+  flex-direction: column;
+}
+#project .content{
+  width: 92%;
+  font-size: 1rem;
+}
+
+/*  Contact Section  */
+
+
+#contact #content{
+  flex-direction: column;
+}
+#contact .content{
+  width: 93%;
+  font-size: 1rem;
+}
+
+
+/*  Footer Section */
+
+footer{
+	padding: 10px;
+	font-size: 0.6em;
+}
+
+#form{
+  width: 92%;
+}
+
+/*  Button Section */
+
+.contact-btn1{
+			display: absolute;
+			right: 1%;
+			bottom: 13.8%;
+		}
+
+.contact-btn2{
+			display: absolute;
+			right: 1%;
+			bottom: 5.8%;
+		}
+
+/* footer section*/
+
+footer{
+  font-size: 0.6rem;
+}
+
+
+/* Utility classes */
+
+.center{
+  text-align: center;
+  font-size: 1rem;
+ 
+
+}
+}
+
+    
+  </style>
+
+</head>
+
+
+
+<body>
+  
+<!--Navigation-bar-->
+
+  <nav id="navbar">
+    <div class="logo">
+      <img src="https://images.unsplash.com/photo-1759394960922-9eb51d1b6d4a?q=80&w=1162&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="logo">
+    </div>
+      <ul>
+      <li class="list"><a href="#home">Home</a></li>
+      <li class="list"><a href="#about">About</a></li>
+      <li class="list"><a href="#qualification">Qualification</a></li>
+      <li class="list"><a href="#skills">Skills</a></li>
+      <li class="list"><a href="#project">Project</a></li>
+      <li class="list"><a href="#contact">Contact</a></li>
+      </ul>
+  </nav>
+  
+  <!--Home-->
+  
+  <section id="home">
+    
+    <h1 class="welcome">Welcome to my Portfolio</h1>
+    
+  <div id="inline">
+    <ul class="intro">
+      <br>
+      <li align="center">Introduction </li><hr>
+      <li>Name : Aman Yadav</li><br>
+      <li>F-Name : Dilram Yadav</li><br>
+      <li>Profile : Student</li><br>
+      <li>Currentaly pursuing O-Level certification</li><br>
+      <li>Vill : Shahkuddanpur</li><br>
+      <li>Dist. : Azamgarh</li><br>
+      <li>State : Uttar Pradesh (276001)</li>
+
+    </ul>
+    
+    <div class="image">
+      <img src="https://images.unsplash.com/photo-1762160505295-5c7329f3d44c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=387">
+    </div>
+  </div>
+  
+  						<p class="intro about-intro justify">
+							"Hello! My name is Aman Yadav. I am a student and web developer passionate about designing creative and functional websites using HTML, CSS, and basic JavaScript. I enjoy working on portfolio websites, animation projects, and digital branding. I have completed several projects, including student portfolios, restaurant websites, and browser-based games. I am enthusiastic about learning new technologies and improving my skills continuously. My key interests are web design, game development, and preparing for government examinations."
+						</p>
+    						
+  </section><hr color="red">
+  
+<!--About-->
+
+ <section id="about">
+ 	
+ 	   <h1 class="center">About</h1>
+ 	   <hr width="40%" size="2px" color="gold">
+		
+		<div class="gellery">
+      <img src="https://cdn.pixabay.com/photo/2025/10/01/05/23/05-23-23-801_1280.jpg">
+		</div>
+		<div class="gellery">
+      <img src="https://cdn.pixabay.com/photo/2025/09/26/04/25/nature-9855976_1280.jpg">
+    </div>
+		<div class="gellery">
+      <img src="https://cdn.pixabay.com/photo/2025/09/26/04/25/mammals-9855977_1280.jpg">
+    </div>
+		<div class="gellery">
+     <img src="https://images.unsplash.com/photo-1759394960953-541bef57d9d7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwcm9maWxlLXBhZ2V8NXx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=500" width="350px">
+    </div>
+    
+    <div id="content">
+    	
+      <div class="content">
+				<h6 style="text-align: center; margin: 0;">About</h6><hr  width="100%">
+				<p>
+					<q>Hi, I’m Aman Yadav—a passionate creator on a journey to turn ideas into inspiring digital experiences.Every project you see here reflects my growth, dreams, and love for learning. Let’s imagine, build, and inspire—together.</q>
+				</p>
+			</div>
+			<div class="content">
+			<h6 style="text-align: center; margin: 0;">Welcome</h6><hr width="100%">
+				<p>
+					<q>Welcome to my little corner of the web—where passion meets purpose and every pixel tells a story. Step in, discover my journey, and find inspiration in the projects I’ve poured my heart into. Glad to have you here!</q>
+				</p>
+			</div>
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Hobbies</h6><hr width="100%">
+				<p>
+					<q>I love exploring new things, learning, reading, and discovering. Among all, reading and learning give me the most joy. I also enjoy watching Marvel movies and Netflix series to relax and get inspired.</q>
+				</p>
+			</div>
+			
+    </div>
+
+</section><hr color="red">
+
+<!--Qualification-->
+
+<section id="qualification">
+  
+ 	   <h1 class="center">Qualification</h1>
+ 	   <hr width="60%" size="2px" color="gold">
+	
+	<div id="content">
+		
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Education</h6><hr width="100%">
+				<p class="left">Highschool : 2023 - R. N. S. Memorial public school, kyampur(basirpur) Azamgarh.<br><br>
+				DCA : 2024 - KS Academy, near PWD office Sarfuddinpur Azamgarh.<br><br>
+				Intermediate : 2025 - Pragati J. K. I. Collage, Mamarakhapur (Teukhar) Azamgarh.<br></p>
+				
+			</div>
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Certificate</h6><hr width="100%">
+				<p class="left">
+				Highschool : with 85% - 2023 
+				<a href="https://drive.google.com/file/d/18U4AxOalxr_AKHLinQzClCighLbdnv0u/view?usp=drivesdk" target="_blank" class="certificate-link">Veiw Certificate</a>
+				<br><br><br>
+				DCA : with A grade - 2024
+				<a href="https://drive.google.com/file/d/14GBxUNTvz77q5Sh7wHalZqWaC3_sF0SQ/view?usp=drivesdk" target="_blank" class="certificate-link">Veiw Certificate</a>
+				<br><br><br>
+				Intermediat : with 81% - 2025
+				<a href="https://drive.google.com/file/d/1xJZsDl9IpFYqXjEw8V9t-anytbgndYts/view?usp=drivesdk" target="_blank" class="certificate-link">Veiw Certificate</a>
+				</p>
+			</div>
+		
+	</div>
+	
+</section><hr color="red">
+
+<!--Skills-->
+
+<section id="skills">
+  
+ 	   <h1 class="center">Skills</h1>
+ 	   <hr width="40%" size="2px" color="gold">
+
+  <div id="content">
+    
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Skills</h6><hr width="100%">
+				<p>
+				English typing<br><br>
+				Hindi typing<br><br>
+				Coral designer
+				</p>
+			</div>
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Experience</h6><hr width="100%">
+				<p>
+				English typing : 6 months - 35wpm<br><br>
+				Hindi typing : 2 months - 15wpm<br><br>
+				Coral designer : 3 months<br>
+				</p>
+			</div>
+    
+  </div>
+  
+</section><hr color="red">
+
+<!--Project-->
+
+<section id="project">
+	
+ 	   <h1 class="center">Project</h1>
+ 	   <hr width="40%" size="2px" color="gold">
+
+	
+	<div id="content">
+		
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Project - 1</h6><hr width="100%">
+				<p>
+				<h5>Project Name: Personal Portfolio Website</h5>
+				<h5>Feature:</h5>
+				
+				<ul>
+					<li>Responsive that looks great on both mobile and desktop.</li><br>
+					<li>Smooth scrolling and user-friendly navigation.</li><br>
+					<li>Separate sections to display my projects.</li><br>
+					<li>Contact from that allow visitor to send me messages & reorts directly.</li>
+				</ul>
+				</p>
+
+			</div>
+			<div class="content">
+				<h6 style="text-align: center; margin: 0;">Project - 2</h6><hr width="100%">
+					<p>
+					<h5>Project Name: Restaurant Website</h5>
+				  <h5>Feature:</h5>
+				
+				<ul>
+					<li>Responsive that looks great on both mobile and desktop.</li><br>
+					<li>Smooth scrolling and user-friendly navigation.</li><br>
+					<li>Easy for book table or order food online.</li><br>
+					<li>Contact from that allow visitor to send review & complete directly.</li>
+				</ul>
+				</p>
+
+				
+			</div>
+
+		
+	</div>
+	
+</section><hr color="red">
+
+<!--contact-->
+
+<section id="contact">
+	
+ 	   <h1 class="center">Contact</h1>
+ 	   <hr width="40%" size="2px" color="gold">
+ 	   
+ 	   <div id="form">
+ 	   		
+ 	   		<span class="left span">Contact</span>
+ 	   		<span style="float: right;">Let's work together </span><br><br>
+ 	   	
+ 	   		<form id="myForm">
+ 	   			
+ 	   			<label for="name">Name</label>
+ 	   				<br><br>
+ 	   			<input class="form" type="text" name="name" placeholder="Enter Your Name" required>
+ 	   			<br><br>
+ 	   			<label for="name">Email</label>
+ 	   				<br><br>
+ 	   			<input class="form" type="email" name="email" placeholder="example@123.com" required>
+ 	   				<br><br>
+  	   			<label for="name">Message</label>
+  	   			<br><br>
+ 	   				<textarea name="message" class="form" cols="42" rows="10" placeholder="Write me all the things we can do together."></textarea>
+ 	   				<br><br>
+ 	   				<button type="submit" name="send" class="btn">SEND MESSAGE</button>
+ 	   				<br><br>
+ 	   		</form>
+ 	   	
+ 	   </div>
+
+	
+	<div id="content">
+		
+			<div class="content">
+			<h3>Aman Yadav</h3>
+			<p class="left">This is my personal portfolio website.<br> created By - Aman Yadav.</p>
+			</div>
+			
+			<div class="content">
+				<h3>Quick links</h3>
+				<a class="quick-links" href="#home">Home</a><br>
+				<a class="quick-links" href="#about">About</a><br>
+				<a class="quick-links" href="#qualification">Qualification</a><br>
+				<a class="quick-links" href="#skills">Skills</a><br>
+				<a class="quick-links" href="#project">Project</a>
+			</div>
+			
+			<div class="content">
+				<h3>Contact</h3>
+				<p class="left">
+				+91 9794387412<br><br>
+				amay965115@gmail.com
+				</p>
+				<a class="quick-contact" style="color: deeppink; border: 1px solid deeppink;" href="https://www.instagram.com/krishnavanshi_aman_4149?igsh=MWVydmY1dGZyMnB1NQ==" target="_blank">Instagram</a>
+				<a class="quick-contact" style="color: blue; border: 1px solid blue;" href="https://www.facebook.com/profile.php?id=100086328616727" target="_blank">Facebook</a>
+				<a class="quick-contact" style="color: red; border: 1px solid red;" href="https://www.youtube.com/@premanand_das3" target="_blank">YouTube</a>
+				
+				<br><br><br>
+			</div>
+		
+	</div>
+
+		<hr>
+		<div class="rights">
+			© 2025 Aman's Personal Portfolio. All right reserved.
+		</div>
+	
+</section><hr color="red">
+
+<!--Footer-->
+
+<section id="footer">
+	
+  <footer>
+		<span>aman's port-folio</span>
+		<span style="float: right; padding-right: 15px;">
+				<a class="footer" href="https://www.facebook.com/profile.php?id=100086328616727" target="_blank">Facebook
+				</a>
+								&nbsp &nbsp &nbsp 
+											X
+								&nbsp &nbsp &nbsp
+				<a class="footer" href="https://www.instagram.com/krishnavanshi_aman_4149?igsh=MWVydmY1dGZyMnB1NQ==" target="_blank">Instagram
+				</a>
+		</span>
+	</footer>
+	
+	
+</section>
+
+<!--button-->
+
+<div>
+
+			<a class="contact-btn1 call" href="tel:+91 9794****12">Call</a>
+			<a class="contact-btn2 insta" href="https://www.instagram.com/krishnavanshi_aman_4149?igsh=MWVydmY1dGZyMnB1NQ==" target="_blank"></a>
+	
+</div>
+
+	
+
+</body>
+
+</html>
